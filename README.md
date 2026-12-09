@@ -1,0 +1,1 @@
+# adspower-global-windows-browser-manager
